@@ -1,20 +1,4 @@
-<div align="center" style="display: flex">
-    <br>
-    <img height="140px" src="./images/Slyhear.png" alt="Slyhear Logo" />
-</div>
-
-<h3 align="center">Slyhear</h3>
-<p align="center">Une application de streaming audio.</p>
-
-<div align="center" style="display: inline-block">
-    <img src="https://img.shields.io/badge/license-MIT-C7191B?style=flat-square" alt="License MIT"/>
-    <!-- <img src="https://img.shields.io/badge/Documentation-non%20disponible-F5F8FA?style=flat-square" alt="Docs"/> -->
-    <!-- <img src="https://img.shields.io/badge/Docker-fabiodevcode/slyhear:dev-1C63ED?style=flat-square" alt="docker"/> -->
-</div>
-
----
-
-Slyhear et une application de streaming audio personnel qui permet de télécharger des musiques depuis des URL youtube et de les utiliser dans l'application.
+R&D d'une application de streaming audio personnel qui permet de télécharger des musiques depuis des URL youtube et de les utiliser dans l'application.
 
 Ce projet à pour but de m'exercer et d'expérimenter un certain nombres de choses tout en contruisant un porjet concret, totalement fonctionnel et utilisable.
 
